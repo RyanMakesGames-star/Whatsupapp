@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate Mini WhatsApp</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+
+<div id="login">
+  <input id="username" placeholder="Enter your name">
+  <button id="loginBtn">Login</button>
+</div>
+
+<div id="app" style="display:none;">
+  <div id="leftPanel">
+    <h3>Settings</h3>
+    <button id="changeUsernameBtn">Change Username</button>
+    <button id="logoutBtn">Logout</button>
+    <button id="toggleThemeBtn">Toggle Theme</button>
+    <button id="clearChatsBtn">Clear All Chats</button>
+    <p>Your ID: <span id="userIdDisplay"></span></p>
+
+    <h3>Add Friend</h3>
+    <input id="addFriendInput" placeholder="Add friend by username">
+    <button id="addFriendBtn">Add Friend</button>
+
+    <h3>Friends</h3>
+    <div id="friendsList"></div>
+  </div>
+
+  <div id="chatBox">
+    <h3 id="chatWith"></h3>
+    <div id="messages"></div>
+    <input id="messageInput" placeholder="Type a message">
+    <button id="sendBtn">Send</button>
+    <button id="callBtn">Call Friend</button>
+  </div>
+
+  <audio id="remoteAudio" autoplay></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #ece5dd;
+  color: #000;
+}
+
+body.dark {
+  background: #222;
+  color: #fff;
+}
+
+#login {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+}
+
+#leftPanel {
+  width: 30%;
+  background: #075e54;
+  color: #fff;
+  padding: 10px;
+}
+
+#leftPanel input {
+  width: 70%;
+  padding: 5px;
+  margin-bottom: 5px;
+}
+
+#leftPanel button {
+  padding: 5px;
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+#friendsList div {
+  cursor: pointer;
+  padding: 5px;
+  margin-bottom: 5px;
+  background: #128c7e;
+  border-radius: 4px;
+}
+
+#friendsList div:hover {
+  background: #25d366;
+}
+
+#chatBox {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+#chatWith {
+  margin: 0 0 10px 0;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  background: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+body.dark #messages {
+  background: #333;
+}
+
+#messageInput {
+  padding: 10px;
+  font-size: 16px;
+  width: calc(100% - 90px);
+}
+
+#sendBtn, #callBtn {
+  padding: 10px;
+  font-size: 16px;
+  margin-left: 5px;
+}
